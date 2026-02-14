@@ -1,5 +1,5 @@
 # Axis For Termux
-Axis For Termux, dor sytem injection quota free with scapper AXISnet.
+Axis For Termux, dor sytem injection quota free with scrapper AXISnet.
 
 # Screenshot
 [![Muhammad Quillen](https://i.ibb.co/zRNbsQd/termux-apiaxis.jpg)](https://www.facebook.com/LyCoXyZ/) 
@@ -7,16 +7,16 @@ Axis For Termux, dor sytem injection quota free with scapper AXISnet.
 # Required Aplication
 - Pastikan Termuxnya dari F-Droid Jangan dari Playstore, supaya enggak banyak yang error.
 
-- Link Termux F-Droid [Termux](https://f-droid.org/repo/com.termux_117.apk) 
+- Link Termux F-Droid [Termux](https://f-droid.org/repo/com.termux_118.apk) 
 ### Install
 - Install **``paket yang dibutuhkan``** terlebih dahulu dengan membuka termux:
 
     ```
-    apt update && apt install upgrade -y
+    pkg update && pkg install upgrade -y
     ```
     
     ```
-    apt install git -y
+    pkg install git -y
     ```
     
     ```
